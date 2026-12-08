@@ -176,7 +176,7 @@ const storageId = `${values.storageNamespace}-storage`,
         storageObject(),
         transportName,
         proxyRegions(values.patreon),
-        `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}${route('/wisp/')}`
+        'wss://magma-mantle.truegrid.cloud/wisp/'
       )
     );
   },

@@ -1,8 +1,8 @@
 {
-	"name": "invisiproxy",
+	"name": "accelerator",
 	"version": "8.4.3",
 	"repository": "https://github.com/QuiteAFancyEmerald/InvisiProxy",
-	"description": "InvisiProxy LTS is a web proxy service that helps you access websites that may be blocked by your network, government or policy all within your browser with no download or setup.",
+	"description": "Accelerator is a self-hosted web proxy interface built on InvisiProxy LTS.",
 	"scripts": {
 		"fresh-install": "pnpm install --frozen-lockfile",
 		"fresh-start": "pnpm run fresh-install && pnpm start",
@@ -84,5 +84,6 @@
 	"engines": {
 		"node": ">=26"
 	},
-	"type": "module"
+	"type": "module",
+	"packageManager": "pnpm@11.23.0+sha512.f00082e5b283a199b74e079da28d155c008fe232f44c8a06ea7ddfa014ecf719fc362f790ecc67b28106ddac2afb24c49a9a079159da560b2ce7d1e98efd11af"
 }

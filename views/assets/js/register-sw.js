@@ -53,10 +53,10 @@ import { createCatchEscapedLinksPlugin } from '../../../src/browser/scramjet-plu
 (() => {
   const swScope = route("/"),
     swAllowedHostnames = ['localhost', '127.0.0.1'],
-    // Regional/Tor proxies are configured server-side (src/server/wisp.ts).
-    // The client only selects the matching Wisp endpoint.
+    // Accelerator uses the configured public Wisp endpoint by default. A
+    // visitor's CustomWisp preference still takes precedence in selectedWisp.
     regions = proxyRegions(values.patreon),
-    wispBase = `${(location.protocol === 'https:' ? 'wss' : 'ws')}://${location.host}${route("/wisp/")}`,
+    wispBase = 'wss://magma-mantle.truegrid.cloud/wisp/',
     storageId = `${values.storageNamespace}-storage`,
     storageObject = () => JSON.parse(localStorage.getItem(storageId)) || {},
     readStorage = (name) => storageObject()[name];

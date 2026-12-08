@@ -10,7 +10,7 @@ export default function Footer() {
 							href={route('/')}
 							title={translate('footer.homeTitle')}
 						>
-							InvisiProxy
+							Accelerator
 						</a>
 					</h3>
 					<p>{translate('footer.tagline')}</p>
@@ -217,7 +217,7 @@ export default function Footer() {
 					<i class="fas fa-coffee" aria-hidden="true"></i>
 				</a>
 			</div>
-			<p class="copyright">InvisiProxy LTS 2020-2026</p>
+			<p class="copyright">Accelerator is a modified InvisiProxy LTS build · <a href={route('/credits')}>Source &amp; AGPL-3.0</a></p>
 		</>
 	);
 }
